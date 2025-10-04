@@ -1,0 +1,74 @@
+{
+  "name": "ulint-config-react",
+  "type": "module",
+  "version": "0.0.7",
+  "description": "React ESLint configuration preset for uLint — includes recommended and strict rules for modern React projects.",
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "scripts": {
+    "prepublishOnly": "pnpm clean && pnpm check-types && pnpm build && pnpm lint",
+    "release": "npm publish --access public",
+    "test": "vitest",
+    "check-types": "pnpm tsc --noEmit",
+    "lint": "pnpm ulint . --max-warnings 0",
+    "clean": "rm -rf dist",
+    "build": "pnpm vite build",
+    "dev": "pnpm vite build -w"
+  },
+  "keywords": [
+    "ulint-config-react",
+    "ulint",
+    "lint",
+    "eslint",
+    "react",
+    "next",
+    "node",
+    "javascript",
+    "wrapper",
+    "linter",
+    "code quality",
+    "code review",
+    "clean code",
+    "static analysis",
+    "eslint-config",
+    "ts",
+    "config",
+    "preset",
+    "frontend",
+    "backend"
+  ],
+  "author": {
+    "name": "Estarlin R",
+    "email": "dev@estarlincito.com",
+    "url": "https://estarlincito.com"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "dist"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/estarlincito/ulint-config-react#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estarlincito/ulint-config-react.git"
+  },
+  "bugs": {
+    "url": "https://github.com/estarlincito/ulint-config-react/issues"
+  },
+  "dependencies": {
+    "ulint-config-ts": "^0.0.7",
+    "eslint": "^9.35.0",
+    "@types/eslint": "^9.6.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "doglob": "^0.0.2",
+    "typescript": "^5.9.2",
+    "ulint": "^0.0.7",
+    "vite": "^7.1.4",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}
